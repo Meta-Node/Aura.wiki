@@ -58,8 +58,3 @@ Hotfix branches are created as needed. Because multiple hotfixes may be worked o
 #### Naming
 
 The name of a hotfix branch should begin with `hotfix` .
-
-### Single Developer
-
-If a single developer works on a temporary branch, it doesn't have to be pushed to origin. It can be merged into the appropriate branch locally and then pushed (or a [pull request](#pull-requests) created).
-
