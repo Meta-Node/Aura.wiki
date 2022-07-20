@@ -57,7 +57,7 @@ Hotfix branches are created as needed. Because multiple hotfixes may be worked o
 
 #### Naming
 
-The name of a hotfix branch should begin with `hotfix`
+The name of a hotfix branch should begin with `hotfix` .
 
 ### Single Developer
 
