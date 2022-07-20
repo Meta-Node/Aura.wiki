@@ -6,7 +6,7 @@ Merges to the `dev` branch will automatically be deployed to `https://aura-be-st
 
 Merges to the `master` branch will automatically be deployed to `https://aura-be.herokuapp.com/` .
 
-PRs to either branch will automatically be deployed to `aura-be-pr-{PR_NUMBER}.herokuapp.com` .
+PRs to either branch will automatically be deployed to `https://aura-be-pr-{PR_NUMBER}.herokuapp.com` .
 
 # Branching guidelines
 
