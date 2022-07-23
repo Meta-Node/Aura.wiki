@@ -4,7 +4,7 @@
 
 Merges to the `dev` branch will automatically be deployed to `https://aura-be-staging.herokuapp.com/` .
 
-Merges to the `master` branch will automatically be deployed to `https://aura-be.herokuapp.com/` .
+Merges to the `master` branch will automatically be deployed to `https://aura.brightid.org` .
 
 PRs to either branch will automatically be deployed to `https://aura-be-pr-{PR_NUMBER}.herokuapp.com` .
 
