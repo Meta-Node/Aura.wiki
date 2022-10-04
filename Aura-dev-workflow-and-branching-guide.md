@@ -27,7 +27,7 @@ Commits to master should be done through a pull request from [`dev`](#dev) or a 
 `Dev` contains code that will probably be ready in time for the next [release](#releases). `Dev` is for testing integrations from feature branches to see if they're ready to be released.
 
 * `Dev` merges into [`master`](#master).
-* [hotfixes](#hotfix-branches) merge into `dev` after they've been merged into [`master`](#master).
+* [`master`](#master) merges into `dev` after [hotfixes](#hotfix-branches).
 
 Because all commits to master come through `dev` or through [hotfixes](#hotfix-branches) that are then merged into `dev`, `dev` should never be behind `master` for long.
 
